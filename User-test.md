@@ -12,13 +12,17 @@ Deze scenario's hebben we op post-its geschreven, zodat dit voor de tester ieder
 ## Scenario test
 (Door Youssra) - test 1
 ![WhatsApp Image 2022-12-16 at 12 00 14 (1)](https://user-images.githubusercontent.com/112861144/208085616-bb4621d3-1dfe-4146-b6a0-fc5d50e681e4.jpeg)
+### Conclusie
 
 ## Website tests
 (Door Badr en Tim) - test 2
 ![WhatsApp Image 2022-12-16 at 12 00 15](https://user-images.githubusercontent.com/112861144/208086089-eb4c8df6-1137-4872-a6d5-d4703194397e.jpeg)
+### Conclusie
 
 (Door Jalal) - Test 3
 ![WhatsApp Image 2022-12-16 at 12 00 15 (1)](https://user-images.githubusercontent.com/112861144/208085832-0b2b7aa8-426b-4539-b760-f6ab81d8f922.jpeg)
+### Conclusie
 
 (Door Maika) - Test 4
 ![WhatsApp Image 2022-12-16 at 12 00 15 (2)](https://user-images.githubusercontent.com/112861144/208085930-e5668cef-a039-4a21-bb7c-464527270c82.jpeg)
+### Conclusie
