@@ -26,3 +26,6 @@ Deze scenario's hebben we op post-its geschreven, zodat dit voor de tester ieder
 (Door Maika) - Test 4
 ![WhatsApp Image 2022-12-16 at 12 00 15 (2)](https://user-images.githubusercontent.com/112861144/208085930-e5668cef-a039-4a21-bb7c-464527270c82.jpeg)
 ### Conclusie
+
+## Issues
+Bekijk de issues op ✨[deze](https://github.com/Maaike0904/Maaike-Nazneen---Vini-Mini-agenda/issues)✨  pagina.
