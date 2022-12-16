@@ -1,5 +1,6 @@
 ## Website
-<img width="1438" alt="Schermafbeelding 2022-12-16 om 12 03 27" src="https://user-images.githubusercontent.com/112861144/208085013-339ebde7-c302-4b8f-b98b-d6bada3584bd.png">
+De website die we hebben laten testen heeft de volgende interface:
+<br><img width="1438" alt="Schermafbeelding 2022-12-16 om 12 03 27" src="https://user-images.githubusercontent.com/112861144/208085013-339ebde7-c302-4b8f-b98b-d6bada3584bd.png">
 
 Als eerst hebben we taken bedacht en er scenario's van gemaakt.
 
